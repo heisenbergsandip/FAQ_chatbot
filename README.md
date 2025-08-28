@@ -41,7 +41,7 @@ faq_chatbot/
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git remote add origin https://github.com/heisenbergsandip/FAQ_chatbot.git
 cd faq_chatbot
 ````
 
